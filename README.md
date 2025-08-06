@@ -214,7 +214,6 @@ This project is licensed under the MIT License.
 
 ---
 
-**Live Demo**: [Deployment URL]
-**GitHub Repository**: [Repository URL]
+**Live Demo**: https://gemini-clone-ivory-zeta.vercel.app/
 
 For any questions or issues, please open an issue on GitHub.
